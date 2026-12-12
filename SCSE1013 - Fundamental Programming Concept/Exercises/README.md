@@ -1,4 +1,4 @@
-# 📝 SCSE1013 Notes
+# 📝 SCSE1013 Exercises
 
 Here are my lecturer exercises for Fundamental Programming Concept
 
