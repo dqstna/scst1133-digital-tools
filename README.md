@@ -1,11 +1,11 @@
 # Hi, I'm Damia Qistina 👋
 
-Welcome to my **SCST1133 Data Engineering Ecosystem** repository! This space documents my digital tools activities, weekly coursework, and technical projects throughout the semester.
+Welcome to my **UTM Data Engineering (2026/2027)** repository! This space documents my digital tools activities, weekly coursework, lecture notes, and technical projects throughout the semester.
 
 ---
 
 ## 🎓 About Me
-- **Program:** Bachelor of Computer Science (Data Engineering) with Honors
+- **Program:** Bachelor of Computer Science (Data Engineering) with Honours
 - **Institution:** Universiti Teknologi Malaysia (UTM)
 - **GitHub:** [@dqstna](https://github.com/dqstna)
 - **LinkedIn:** [Damia Qistina](https://www.linkedin.com/in/damia-qistina-43826634b)
@@ -13,16 +13,20 @@ Welcome to my **SCST1133 Data Engineering Ecosystem** repository! This space doc
 
 ---
 
-## 🛠️ Course Activities & Progress
-*I will update this section as I complete new tasks and prototypes:*
+## 📚 Current Courses (2026/2027)
+*Click on any course below to view my notes, exercises, and materials:*
 
-- [x] **Activity 1:** Create and configure course GitHub repository (`scst1133-digital-tools`)
-- [x] **Activity 2:** Add student profile in Markdown
-- [ ] **Activity 3:** Project homepage setup
-- [ ] **Activity 4:** UI/UX Prototyping (Figma prototype link)
+| Course Code | Course Name |
+| :--- | :--- |
+| **SCSC1013-01** | [Computer System and Organization](./SCSC1013-Computer-System-and-Organization) |
+| **SCSE1013-07** | [Fundamental Programming Concepts](./SCSE1013-Fundamental-Programming-Concepts) |
+| **SCSS1013-03** | [Discrete Structure](./SCSS1013-Discrete-Structure) |
+| **SCST1053-03** | [Introduction to Cloud Computing](./SCST1053-Introduction-to-Cloud-Computing) |
+| **SCST1133-01** | [Data Engineering Ecosystem](./SCST1133-Data-Engineering-Ecosystem) |
+| **ULRS1122-24** | [Malaysian Nation-State Aspiration](./ULRS1122-Malaysian-Nation-State-Aspiration) |
 
 ---
 
 ## 🔗 Quick Links
 - **LinkedIn Profile:** [linkedin.com/in/damia-qistina-43826634b](https://www.linkedin.com/in/damia-qistina-43826634b)
-- **Figma Prototype:** - **Figma Prototype:** (https://www.figma.com/proto/kUxL5TyrMGBv8Pn8UlAL6G/program_1?node-id=1-5&p=f&t=xnXHokceGCzAOO2Z-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A4&starting-point-node-id=1%3A5)
+- **Figma Prototype:** [View Program 1 Prototype](https://www.figma.com/proto/kUxL5TyrMGBv8Pn8UlAL6G/program_1?node-id=1-5&p=f&t=xnXHokceGCzAOO2Z-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A4&starting-point-node-id=1%3A5)
